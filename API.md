@@ -141,7 +141,7 @@ Example:
 
 ### 5.4 disable
 
-Disable adding rectangles and hide the rectangles added already. 
+Disable adding new rectangles and hide the rectangles added already. 
 
 Example:
 
@@ -149,7 +149,7 @@ Example:
 
 ### 5.5 enable
 
-Enable adding rectangles and show the rectangles added already.
+Enable adding new rectangles and show the rectangles added already.
 
 Example:
 
