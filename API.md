@@ -6,7 +6,11 @@ Rectangle-Comment is initialized by calling the constructor of RectangleComment 
 
 HTML:
 
-     <img id="example" src="example.jpg">
+    <div style="position: relative">
+      <img id="example" src="example.jpg">
+    </div>
+
+You must set position in CSS of the parent element of the img tag "relative".
 
 The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options/Callbacks.
 
