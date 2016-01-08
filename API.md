@@ -59,6 +59,8 @@ Example:
         };
     }
 
+Return value is an object to specify properties of a rectangle to be added.
+
 * userName : 
 * userIcon : 
 * date : String not Date object.
