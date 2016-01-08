@@ -65,7 +65,7 @@ Return value is an object to specify properties of a rectangle to be added.
 * userIcon : 
 * date : String not Date object.
 
-A rectangle will not be created on the image if callback returns false.
+Or a rectangle will not be created on the image if callback returns false.
 
     function(x, y, width, height, color, number, comment) {      
         return false;
