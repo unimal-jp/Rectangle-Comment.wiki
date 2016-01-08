@@ -10,7 +10,7 @@ HTML:
       <img id="example" src="example.jpg">
     </div>
 
-**Note: You must set "position" property in CSS of the parent element of the img tag "relative".**
+**Note: You must set "position" property in CSS of the parent element of the \<img\> tag "relative".**
 
 The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options/Callbacks.
 
