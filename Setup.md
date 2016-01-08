@@ -12,7 +12,7 @@
         <div style="position: relative">
           <img id="example" src="example.jpg">
         </div>
-
+    
         <script type="text/javascript">
           var rectangleComment = new RectangleComment("example");
         </script>
