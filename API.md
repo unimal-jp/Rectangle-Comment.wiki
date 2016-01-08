@@ -61,7 +61,7 @@ Example:
 
 * userName : 
 * userIcon : 
-* date : String formatted not Date object.
+* date : String not Date object.
 
 A rectangle will not be created on the image if callback returns false.
 
