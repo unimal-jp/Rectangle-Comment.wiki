@@ -75,9 +75,16 @@ Or a rectangle will not be added on the image if callback returns false.
 
 ### 5.1 addRect
 
+Add a rectangle. The purpose is to restore the rectangles which you persisted to a database and so on before.
+
 ### 5.2 setBorderColor
 
+Set the border color of rectangles to be added after this function is called.
+
 ### 5.3 resizeImage
+
+Resize the image. The rectangles on the image will be Resized together.  
+Specify value as a percentage.
 
 ### 5.4 enable
 
