@@ -8,7 +8,7 @@ HTML:
 
      <img id="example" src="example.jpg">
 
-The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options:
+The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options/Callbacks:
 
     var rectangleComment = new RectangleComment("example",
       {
@@ -22,6 +22,40 @@ The constructor's second argument is an object that allows you to initialize Rec
             userIcon : "http://icon.test/img/tom.png",
             date : "2016/01/06 20:50:30"
           };
-        },
+        }
       }
     );
+
+## Options
+
+### resources
+
+An object listing text on the UI
+
+labelAddButton
+
+Example:
+
+    resources : {
+      labelAddButton : "Add"
+    },
+
+## Callbacks
+
+### onBeforeRectCreated
+
+Example:
+
+    function(x, y, width, height, color, number, comment) {      
+        return {
+            userName : "Tom",
+            userIcon : "http://icon.test/img/tom.png",
+            date : "2016/01/06 20:50:30"
+        };
+    }
+
+A rectangle will not be added on the image if callback returns false;
+
+    function(x, y, width, height, color, number, comment) {      
+        return false;
+    }
