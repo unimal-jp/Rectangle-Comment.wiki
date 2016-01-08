@@ -6,4 +6,4 @@ Rectangle-Comment is initialized by calling the constructor of RectangleComment 
 
 HTML:
 
-   \<img id="example" src="example.jpg"\>
+    \<img id="example" src="example.jpg"\>
