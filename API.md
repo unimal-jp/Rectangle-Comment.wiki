@@ -8,7 +8,7 @@ HTML:
 
      <img id="example" src="example.jpg">
 
-The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options/Callbacks:
+The constructor's second argument is an object that allows you to initialize Rectangle-Comment with Options/Callbacks.
 
     var rectangleComment = new RectangleComment("example",
       {
