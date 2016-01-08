@@ -32,8 +32,7 @@ The constructor's second argument is an object that allows you to initialize Rec
 
 An object listing resources on the UI.
 
-* labelAddButton
-Label of button to add rectangle
+* labelAddButton : Specify label of button to add rectangle
 
 Example:
 
