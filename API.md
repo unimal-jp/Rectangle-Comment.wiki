@@ -44,9 +44,14 @@ Example:
 
 ### onBeforeRectCreated
 
+CallBack called before a rectangle is created on the image after user pushes add button.  
+You can use this callback for two purposes: the first is to persist data passed from the arguments to a database and so on, the second is to return 
+
 Example:
 
-    function(x, y, width, height, color, number, comment) {      
+    function(x, y, width, height, color, number, comment) {
+        //Persist data
+     
         return {
             userName : "Tom",
             userIcon : "http://icon.test/img/tom.png",
@@ -54,7 +59,11 @@ Example:
         };
     }
 
-A rectangle will not be added on the image if callback returns false.
+* userName : 
+* userIcon : 
+* date : String formatted not Date object.
+
+A rectangle will not be created on the image if callback returns false.
 
     function(x, y, width, height, color, number, comment) {      
         return false;
