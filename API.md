@@ -139,18 +139,18 @@ Example:
 
     rectangleComment.resizeImage(80);
 
-### 5.4 hide
+### 5.4 disable
 
-Hide rectangles. But the date of the rectangles will not be removed. You can show the hidden rectangles calling show function.
-
-Example:
-
-    rectangleComment.hide();
-
-### 5.5 show
-
-Show rectangles.
+Disable adding rectangles and hide the rectangles added already. 
 
 Example:
 
-    rectangleComment.show();
+    rectangleComment.disable();
+
+### 5.5 enable
+
+Enable adding rectangles and show the rectangles added already.
+
+Example:
+
+    rectangleComment.enable();
