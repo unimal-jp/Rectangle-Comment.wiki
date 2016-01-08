@@ -88,7 +88,7 @@ Specify value as a percentage.
 
 ### 5.4 hide
 
-Hide rectangles. The date of rectangles will not be removed. You can resume the disabled rectangles calling enable function.
+Hide rectangles. But the date of the rectangles will not be removed. You can show the hidden rectangles calling show function.
 
 ### 5.5 show
 
