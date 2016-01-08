@@ -1,6 +1,6 @@
 1. Download rectangle_comment.js.
 
-2. Prepare any image file.
+2. Prepare a image file.
 
 3. Write html file as below.
 
