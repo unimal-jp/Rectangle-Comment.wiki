@@ -86,6 +86,10 @@ Set the border color of rectangles to be added after this function is called.
 Resize the image. The rectangles on the image will be Resized together.  
 Specify value as a percentage.
 
-### 5.4 enable
+### 5.4 hide
 
-### 5.5 disable
+Hide rectangles. The date of rectangles will not be removed. You can resume the disabled rectangles calling enable function.
+
+### 5.5 show
+
+Show rectangles.
