@@ -4,7 +4,7 @@
 
 3. Write html file as below.
 
-     \<html\>
+
        <head>
          <script type="text/javascript" src="rectangle_comment.js"></script>
        </head>
@@ -17,4 +17,3 @@
            var rectangleComment = new RectangleComment("example");
          </script>
        </body>
-     </html>
