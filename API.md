@@ -45,7 +45,7 @@ Example:
 ### 3.1 onBeforeRectCreated
 
 CallBack called before a rectangle is added on the image after user pushes add button.  
-You can use this callback for two purposes: the first is to persist data passed from the arguments to a database and so on, the second is to return options to specify properties of a rectangle to be added.
+You can use this callback for two purposes: the first is to persist data passed from the arguments to a database and so on, the second is to return options to specify properties of a new rectangle to be added.
 
 Example:
 
