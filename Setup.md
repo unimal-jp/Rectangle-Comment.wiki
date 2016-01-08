@@ -2,7 +2,7 @@
 
 2. Prepare a image file.
 
-3. Write html file as below.
+3. Write a html file as below.
 
 ```
 <html>
