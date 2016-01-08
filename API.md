@@ -71,6 +71,16 @@ Or a rectangle will not be added on the image if callback returns false.
         return false;
     }
 
+Arguments:
+
+* x : (number)
+* y :  (number)
+* width :  (number)
+* height : (number)
+* color : (string)
+* number : (number)
+* comment : (string)
+
 ## 5. Functions
 
 ### 5.1 addRect
@@ -95,7 +105,7 @@ Arguments:
 * x : (number)
 * y :  (number)
 * width :  (number)
-* height : 
+* height : (number)
 * color : (string)
 * comment : (string)
 * date : (string)
