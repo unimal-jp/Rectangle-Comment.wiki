@@ -70,3 +70,15 @@ Or a rectangle will not be added on the image if callback returns false.
     function(x, y, width, height, color, number, comment) {      
         return false;
     }
+
+## 5. Functions
+
+### 5.1 addRect
+
+### 5.2 setBorderColor
+
+### 5.3 resizeImage
+
+### 5.4 enable
+
+### 5.5 disable
