@@ -10,7 +10,7 @@
       </head>
       <body>
         <div style="position: relative">
-          \<img id="example" src="example.jpg"\>
+          <img id="example" src="example.jpg">
         </div>
 
         <script type="text/javascript">
