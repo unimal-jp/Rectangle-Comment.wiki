@@ -77,6 +77,8 @@ Or a rectangle will not be added on the image if callback returns false.
 
 Add a rectangle. The purpose is to restore the rectangles which you persisted to a database and so on before.
 
+Example:
+
     rectangleComment.addRect(
       50, 50, 100, 100, 
       "rgba(255,255,255,0.90)", 
@@ -86,16 +88,40 @@ Add a rectangle. The purpose is to restore the rectangles which you persisted to
       "img/imaguma.png"
     );
 
+Arguments:
+
+    rectangleComment.addRect(x, y, width, height, color, comment, date, userName, userIcon)
+
+* x : (number)
+* y :  (number)
+* width :  (number)
+* height : 
+* color : (string)
+* comment : (string)
+* date : (string)
+* userName : (string)
+* userIcon : (string)
+
 ### 5.2 setBorderColor
 
 Set the border color of rectangles to be added after this function is called.
 
+Example:
+
     rectangleComment.addRect("rgba(255,0,0,0.90)");
+
+Argument:
+
+    rectangleComment.addRect(color);
+
+* color : (string)
 
 ### 5.3 resizeImage
 
 Resize the image. The rectangles on the image will be Resized together.  
 Specify value as a percentage.
+
+Example:
 
     rectangleComment.resizeImage(80);
 
@@ -103,10 +129,14 @@ Specify value as a percentage.
 
 Hide rectangles. But the date of the rectangles will not be removed. You can show the hidden rectangles calling show function.
 
+Example:
+
     rectangleComment.hide();
 
 ### 5.5 show
 
 Show rectangles.
+
+Example:
 
     rectangleComment.show();
