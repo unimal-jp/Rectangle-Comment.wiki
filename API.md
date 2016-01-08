@@ -54,7 +54,7 @@ Example:
         };
     }
 
-A rectangle will not be added on the image if callback returns false:
+A rectangle will not be added on the image if callback returns false.
 
     function(x, y, width, height, color, number, comment) {      
         return false;
