@@ -85,9 +85,9 @@ Arguments:
 * number : (number)
 * comment : (string)
 
-## 5. Functions
+## 4. Functions
 
-### 5.1 addRect
+### 4.1 addRect
 
 Add a rectangle. The purpose is to restore the rectangles which you persisted to a database and so on before.
 
@@ -130,7 +130,7 @@ Argument:
 
 * color : (string)
 
-### 5.3 resizeImage
+### 4.3 resizeImage
 
 Resize the image. The rectangles on the image will be Resized together.  
 Specify value as a percentage.
@@ -139,7 +139,7 @@ Example:
 
     rectangleComment.resizeImage(80);
 
-### 5.4 disable
+### 4.4 disable
 
 Disable adding new rectangles and hide the rectangles added already. 
 
@@ -147,7 +147,7 @@ Example:
 
     rectangleComment.disable();
 
-### 5.5 enable
+### 4.5 enable
 
 Enable adding new rectangles and show the rectangles added already.
 
