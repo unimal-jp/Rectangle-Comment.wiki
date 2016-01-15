@@ -116,7 +116,7 @@ Arguments:
 * userName : (string)
 * userIcon : (string)
 
-### 5.2 setBorderColor
+### 4.2 setBorderColor
 
 Set the border color of rectangles to be added after this function is called.
 
